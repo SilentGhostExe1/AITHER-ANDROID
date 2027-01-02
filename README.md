@@ -39,3 +39,8 @@ The Android client is native and does not load the AITHER website. Vercel is not
 ## Package identity warning
 
 The release application ID is `com.aithergroup.aither`. The debug build uses the suffix `.debug` so it can be installed alongside a release build.
+
+
+## Alpha UI preview
+
+The native Compose shell includes Home, Voice preview, and Profile tabs. Chat submission currently displays a local preview notice; it does not call an AI backend. Voice controls are UI-only and do not access the microphone or speech services. Guest exploration is available without sign-in.
